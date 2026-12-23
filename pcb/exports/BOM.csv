@@ -1,0 +1,53 @@
+Reference,Value,Footprint,Notes
+C6,10n,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,Tone oscillator cap (LTspice C4=10nF); CP_Radial footprint used in rev 1
+C7,1n,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,Gate oscillator cap (LTspice C3 scaled 1nF; report notes 3.3nF/100nF); CP_Radial footprint in rev 1
+C8,10n,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,NE555P CONT pin 5 bypass (LTspice C1=10nF); CP_Radial footprint in rev 1
+C9,4.4n,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,NE555P timing cap (4.4nF in KiCad; LTspice C2=1nF scaled / 1uF hardware); CP_Radial footprint in rev 1
+C10,20n,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,Indicator/buzzer placeholder (LTspice CPZ1=20nF); CP_Radial footprint in rev 1
+D1,1N4007,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,Relay coil flyback diode
+D2,1N4007,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,Wired-AND logic diode (LTspice uses 1N4148)
+D3,1N4007,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,Wired-AND logic diode (LTspice uses 1N4148)
+D4,1N4007,Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal,Wired-AND logic diode (LTspice uses 1N4148)
+J1,Conn_01x02,Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical,12V DC / GND power input
+K1,Relay_SPDT,Relay_THT:Relay_1-Form-C_Schrack-RYII_RM3.2mm,12V SPDT output relay (pins 11/12/14 unconnected on rev 1 PCB)
+Q1,BC548,Package_TO_SOT_THT:TO-92_Inline,NPN relay driver (LTspice T1=2N3904)
+R1,10k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,CD4040 Reset pull-down
+R2,20k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R3,20k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R4,20k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R5,20k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R6,20k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R7,20k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R8,20k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R9,20k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R10,20k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R12,20k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R13,10k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R14,10k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R15,10k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R16,10k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R17,10k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R18,10k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R19,10k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R20,10k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R21,10k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R22,10k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder resistor
+R23,20k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder termination (2R)
+R24,1M,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,NE555P timing resistor
+R25,120k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,NE555P charge timing resistor
+R26,1M,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,Wired-AND pull-up resistor
+R27,4.7M,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,Slow gate oscillator feedback resistor
+R28,100k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,Tone oscillator feedback resistor
+R29,4.7k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,Q1 base resistor
+R32,20k,Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal,11-bit R-2R ladder 2R leg (corresponds to R11 on .kicad_pcb)
+RV1,10k,Potentiometer_THT:Potentiometer_Bourns_3386P_Vertical,Threshold reference potentiometer
+SW1,SW_Push,Button_Switch_THT:SW_PUSH_6mm,Start/Reset push button
+U1,4040,Package_DIP:DIP-16_W7.62mm,12-stage binary ripple counter (Q1-Q11 wired; LTspice U2)
+U2,4069,Package_DIP:DIP-14_W7.62mm,Hex inverter (1 gate used in rev 1)
+U3,NE555P,Package_DIP:DIP-8_W7.62mm,NE555P astable clock (LTspice U1)
+U4,4069,Package_DIP:DIP-14_W7.62mm,Hex inverter (1 gate used in rev 1)
+U5,4069,Package_DIP:DIP-14_W7.62mm,Hex inverter (1 gate used in rev 1)
+U6,4069,Package_DIP:DIP-14_W7.62mm,Hex inverter (1 gate used in rev 1)
+U7,4069,Package_DIP:DIP-14_W7.62mm,Hex inverter (1 gate used in rev 1)
+U8,LM358,Package_DIP:DIP-8_W7.62mm,Dual op-amp buffer (1 unit used in rev 1)
+U9,LM358,Package_DIP:DIP-8_W7.62mm,Dual op-amp comparator (1 unit used in rev 1)
